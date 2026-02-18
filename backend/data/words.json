@@ -1,0 +1,64 @@
+{
+  "categories": {
+    "animals": {
+      "easy": ["cat", "dog", "fish", "bird", "horse", "cow", "pig", "duck", "frog", "bear", "lion", "mouse", "snake", "wolf", "deer", "bat", "bee", "ant", "owl", "fox", "crab", "shark", "whale", "snail", "worm", "goat", "hen", "ram", "rat", "seal", "swan", "crow", "eel", "fly", "yak"],
+      "medium": ["elephant", "giraffe", "penguin", "dolphin", "octopus", "kangaroo", "parrot", "turtle", "butterfly", "squirrel", "monkey", "zebra", "lobster", "peacock", "hamster", "gorilla", "camel", "rabbit", "rooster", "walrus"],
+      "hard": ["chameleon", "platypus", "armadillo", "porcupine", "salamander", "flamingo", "jellyfish", "scorpion"]
+    },
+    "food": {
+      "easy": ["pizza", "cake", "apple", "bread", "egg", "milk", "rice", "soup", "corn", "pie", "banana", "cookie", "cheese", "grape", "lemon", "cherry", "bacon", "pasta", "taco", "donut", "ice cream", "fries", "hot dog", "candy", "steak", "toast", "jam", "butter", "carrot", "onion", "pear", "plum", "mango", "olive", "peach"],
+      "medium": ["hamburger", "spaghetti", "pancake", "sandwich", "chocolate", "popcorn", "broccoli", "mushroom", "pineapple", "watermelon", "sausage", "pretzel", "burrito", "lasagna", "cupcake", "waffle", "noodles", "brownie", "milkshake", "omelette"],
+      "hard": ["croissant", "avocado", "artichoke", "cinnamon", "cauliflower", "asparagus", "pomegranate", "guacamole"]
+    },
+    "objects": {
+      "easy": ["chair", "table", "book", "phone", "clock", "lamp", "door", "key", "cup", "hat", "shoe", "ball", "box", "flag", "bell", "coin", "ring", "rope", "drum", "gift", "pen", "bag", "bed", "map", "star", "heart", "bone", "sword", "crown", "wheel", "spoon", "fork", "knife", "arrow", "ladder"],
+      "medium": ["umbrella", "telescope", "backpack", "scissors", "keyboard", "suitcase", "envelope", "calendar", "binoculars", "headphones", "flashlight", "toolbox", "candle", "toothbrush", "paintbrush", "glasses", "compass", "trophy", "battery", "magnet"],
+      "hard": ["chandelier", "metronome", "hourglass", "typewriter", "microscope", "stethoscope", "accordion", "trampoline"]
+    },
+    "actions": {
+      "easy": ["run", "jump", "swim", "dance", "sleep", "cook", "sing", "read", "fly", "climb", "eat", "cry", "hug", "wave", "kick", "draw", "dig", "pour", "push", "pull", "sit", "walk", "hide", "kiss", "clap", "smile", "fight", "ride", "blow", "catch"],
+      "medium": ["juggle", "whistle", "sneeze", "fishing", "painting", "camping", "surfing", "bowling", "skating", "diving", "yawn", "stretch", "knitting", "gardening", "shopping"],
+      "hard": ["skydiving", "sleepwalking", "tightrope", "meditating", "breakdancing", "yodeling"]
+    },
+    "places": {
+      "easy": ["beach", "park", "school", "house", "moon", "farm", "lake", "cave", "garden", "bridge", "church", "jail", "tower", "forest", "desert", "island", "castle", "barn", "tent", "pool", "zoo", "gym", "bank", "shop", "hill", "road", "well", "city", "nest", "igloo"],
+      "medium": ["hospital", "airport", "volcano", "pyramid", "lighthouse", "waterfall", "museum", "stadium", "theater", "library", "factory", "fountain", "aquarium", "cemetery", "harbor"],
+      "hard": ["colosseum", "stonehenge", "observatory", "plantation", "amphitheater", "catacomb"]
+    },
+    "nature": {
+      "easy": ["sun", "tree", "rain", "star", "flower", "cloud", "snow", "river", "mountain", "fire", "leaf", "rock", "ocean", "wind", "grass", "ice", "mud", "rose", "storm", "wave", "bush", "seed", "pond", "moon", "hill", "vine", "log", "lake", "sand", "web"],
+      "medium": ["rainbow", "tornado", "lightning", "iceberg", "earthquake", "avalanche", "cactus", "coral", "glacier", "meteor", "volcano", "jungle", "swamp", "canyon", "geyser"],
+      "hard": ["stalactite", "aurora", "quicksand", "tumbleweed", "whirlpool", "erosion"]
+    },
+    "vehicles": {
+      "easy": ["car", "bus", "boat", "bike", "train", "truck", "plane", "ship", "taxi", "van", "sled", "raft", "jet", "rocket", "canoe", "kart", "wagon"],
+      "medium": ["helicopter", "submarine", "motorcycle", "ambulance", "sailboat", "spaceship", "tractor", "scooter", "bulldozer", "limousine", "firetruck", "gondola"],
+      "hard": ["catamaran", "hovercraft", "zeppelin", "rickshaw", "chariot"]
+    },
+    "clothing": {
+      "easy": ["shirt", "pants", "shoe", "hat", "sock", "dress", "belt", "coat", "scarf", "boot", "glove", "mask", "cape", "vest", "skirt", "tie", "bra", "cap", "gown", "robe"],
+      "medium": ["sweater", "necktie", "sandals", "bathrobe", "overalls", "raincoat", "tuxedo", "helmet", "apron", "bikini", "pajamas", "poncho"],
+      "hard": ["suspenders", "lederhosen", "sombrero", "monocle", "kimono"]
+    },
+    "sports": {
+      "easy": ["golf", "tennis", "soccer", "boxing", "hockey", "rugby", "yoga", "skiing", "karate", "run", "swim", "bike", "surf", "darts"],
+      "medium": ["baseball", "basketball", "football", "volleyball", "wrestling", "archery", "fencing", "marathon", "cricket", "polo"],
+      "hard": ["badminton", "gymnastics", "bobsled", "lacrosse", "triathlon"]
+    },
+    "household": {
+      "easy": ["bed", "sofa", "oven", "sink", "bath", "fan", "iron", "broom", "mop", "pillow", "door", "lamp", "rug", "pot", "pan", "soap", "tap", "jar", "bin", "plug", "vase", "comb", "towel", "brush"],
+      "medium": ["blender", "curtain", "fireplace", "dishwasher", "bookshelf", "doorbell", "staircase", "wardrobe", "freezer", "toaster"],
+      "hard": ["thermostat", "chandelier", "humidifier", "dehumidifier"]
+    },
+    "body": {
+      "easy": ["eye", "ear", "nose", "hand", "foot", "mouth", "hair", "tooth", "arm", "leg", "lips", "head", "neck", "back", "knee", "toe", "thumb", "bone", "face", "chin"],
+      "medium": ["elbow", "tongue", "ankle", "eyebrow", "shoulder", "stomach", "finger", "muscle", "brain", "heart"],
+      "hard": ["skeleton", "ribcage", "intestine", "vertebrae"]
+    },
+    "things": {
+      "easy": ["sun", "rain", "snow", "fire", "smoke", "ghost", "angel", "baby", "king", "queen", "witch", "robot", "ninja", "pirate", "clown", "wizard", "dragon", "mermaid", "fairy", "zombie"],
+      "medium": ["astronaut", "detective", "snowman", "scarecrow", "unicorn", "vampire", "werewolf", "centaur", "gladiator", "superhero"],
+      "hard": ["frankenstein", "minotaur", "leprechaun", "grim reaper"]
+    }
+  }
+}
